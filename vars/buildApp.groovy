@@ -3,8 +3,10 @@ def call() {
     echo 'Building Maven application...'
 
     dir('maven-demo') {
-        sh 'mvn clean package -DskipTests'
+        sh 'mvn package -DskipTests'
     }
 
     echo 'Maven build completed!'
 }
+
+
