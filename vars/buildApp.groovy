@@ -1,8 +1,7 @@
+def call(String projectDirectory) {
+    echo "Building project in ${projectDirectory}"
 
-def call() {
-    echo 'Building Maven application...'
-
-    dir('maven-demo') {
+    dir(projectDirectory) {
         sh 'mvn package -DskipTests'
     }
 
